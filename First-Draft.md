@@ -1,6 +1,6 @@
 # Introduction
 
-Please refer to the first version of this library [WPF Printing Library v1.0](http://michaelmairegger.wordpress.com/2011/01/17/printing-in-wpf/)
+> For an initial overview please refer to the first version of this library [WPF Printing Library v1.0](http://michaelmairegger.wordpress.com/2011/01/17/printing-in-wpf/)
 
 
 ## What can be done until now using this library?
