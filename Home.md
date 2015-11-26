@@ -23,11 +23,6 @@
 3. It is now possible to print to OneNote or XPS.
 4. It is now possible to decide whether e.g the footer is printed only on the last page.
 
-## Furure Work
-
-1. Compatibility with UWP
-2. ...
-
 # Class Library
 
 ##PrintAppendixes
@@ -212,3 +207,8 @@ As you might have seen in the PrintProcessor class there is a GetBackgroud() met
 You can download a complete working "Visual Studio 2012 project" that demonstrates my printing library by using this link: [Click here to download the sample project.](http://michaelmairegger.files.wordpress.com/2013/03/printinglibrarypresentationproject_2013-03-30-11-51-39z.docx)
 
 >NOTE: please change the file format of the downloading document from `.docx` to `.zip`.
+
+## Furure Work
+
+1. Compatibility with UWP
+2. ...
