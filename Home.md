@@ -18,12 +18,14 @@
 
 ## Resolved drawbacks from v1.0
 
-1. ~~If an item is longer than the available space for printing items you will get an infinite loop.~~
-2. According standards of WPF, that a control is created only in the main thread, you cannot print in background(I will check that and try to fix it) **Not possible**
-3. ~~Impossible to print to OneNote and XPS.~~
-4. ~~Until now not possible to decide whether the footer is printed only on the last page according to that you also cannot decide whether a header is printed only on the first page.~~
-5. Only compatible with WPF (I will not change that).
+1. If an item is longer than the available space for printing items you will now not get an infinite loop.
+2. According standards of WPF, that a control is created only in the main thread, you cannot print in background
+3. It is now possible to print to OneNote or XPS.
+4. It is now possible to decide whether e.g the footer is printed only on the last page.
 
+## Furure Work
+
+1. Compatibility with UWP
 
 # Class Library
 
